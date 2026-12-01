@@ -1,0 +1,15 @@
+{
+  "name": "online-car-rental-app",
+  "version": "1.0.0",
+  "description": "Full-stack Online Car Rental Web Application with React, Node/Express, and MySQL",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "server:start": "npm --prefix server start",
+    "init-db": "npm --prefix server run init-db",
+    "build:client": "npm --prefix client run build"
+  },
+  "keywords": ["car-rental", "full-stack", "react", "express", "mysql", "college-project"],
+  "author": "Antigravity",
+  "license": "ISC"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "car-rental-server",
+  "version": "1.0.0",
+  "description": "REST API backend for Online Car Rental web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node orchestrator.js",
+    "microservices": "node orchestrator.js",
+    "monolith": "node server.js",
+    "dev": "node orchestrator.js",
+    "init-db": "node scripts/initDb.js"
+  },
+  "keywords": [
+    "car-rental",
+    "express",
+    "mysql",
+    "jwt",
+    "college-project"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "http-proxy-middleware": "^4.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.9.7"
+  }
+}
